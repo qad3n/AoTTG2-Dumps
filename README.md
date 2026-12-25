@@ -2,11 +2,11 @@
 
 Decompiled source for AoTTG2, taken from Ghidra dumps of the Linux standalone build (game version `11.15.2026`, Unity 6000.3.27f2).
 
-The game is built with IL2CPP, so many original names are stripped. Some identifiers here are placeholders, but the structure and logic match the binaries. 99.9% of methods match their machine code on every call, string literal and virtual call. The 30 methods that do not carry a `// fidelity:` comment under their address listing what the C leaves out.
+The game is built with IL2CPP, so many original names are stripped. Some identifiers here are placeholders, but the structure and logic match the binaries. 99.9% of methods match their machine code on every call, string literal and virtual call. The 37 methods that do not carry a `// fidelity:` comment under their address listing what the C leaves out.
 
 ## cpp/
 
-Ghidra C output for each game type, with IL2CPP structs and signatures applied. This is where the real method bodies live.
+Ghidra C output for each game type and for the bundled Photon libraries (`Photon3Unity3D`, `PhotonRealtime`, `PhotonUnityNetworking`, `PhotonChat`, `PhotonVoice`), with IL2CPP structs and signatures applied. This is where the real method bodies live.
 
 ## csharp_body_deref/
 

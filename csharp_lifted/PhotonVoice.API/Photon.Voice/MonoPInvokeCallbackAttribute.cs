@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.MonoPInvokeCallbackAttribute
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/MonoPInvokeCallbackAttribute.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/Util.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -21,5 +21,9 @@ public class MonoPInvokeCallbackAttribute : Attribute
 	[Address(RVA = "0x5706C80", Offset = "0x5705C80", VA = "0x5706C80")]
 	public MonoPInvokeCallbackAttribute(Type t)
 	{
+		// Lifted from source/cpp/Photon/Voice/MonoPInvokeCallbackAttribute.c (Photon.Voice.MonoPInvokeCallbackAttribute$$.ctor): clean
+		base();
+		this.type = t;
+		return;
 	}
 }

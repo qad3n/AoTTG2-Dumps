@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.MonoBehaviourPun
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/MonoBehaviourPun.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/PunClasses.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 using UnityEngine;
@@ -24,7 +24,21 @@ public class MonoBehaviourPun : MonoBehaviour
 		[Address(RVA = "0x56E6140", Offset = "0x56E5140", VA = "0x56E6140")]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Pun/MonoBehaviourPun.c (Photon.Pun.MonoBehaviourPun$$get_photonView): 2 lines keep C-only constructs
+			PhotonView* targetAddress;
+			bool bVar1;
+			Transform t;
+			PhotonView pPVar2;
+
+			pPVar2 = this.pvCache;
+			targetAddress = &this.pvCache;
+			bVar1 = ((Object)pPVar2 == null);
+			if (bVar1) {
+				t = this.transform;
+				pPVar2 = NestedComponentUtilities.GetParentComponent<PhotonView>(t);
+				*targetAddress = pPVar2;
+			}
+			return *targetAddress;
 		}
 	}
 
@@ -32,5 +46,8 @@ public class MonoBehaviourPun : MonoBehaviour
 	[Address(RVA = "0x56E6210", Offset = "0x56E5210", VA = "0x56E6210")]
 	public MonoBehaviourPun()
 	{
+		// Lifted from source/cpp/Photon/Pun/MonoBehaviourPun.c (Photon.Pun.MonoBehaviourPun$$.ctor): clean
+		base();
+		return;
 	}
 }

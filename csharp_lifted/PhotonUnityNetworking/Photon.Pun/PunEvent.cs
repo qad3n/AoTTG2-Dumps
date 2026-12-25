@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.PunEvent
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/PunEvent.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/PunClasses.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -52,5 +52,8 @@ internal class PunEvent
 	[Address(RVA = "0x56E6510", Offset = "0x56E5510", VA = "0x56E6510")]
 	public PunEvent()
 	{
+		// Lifted from source/cpp/Photon/Pun/PunEvent.c (Photon.Pun.PunEvent$$.ctor): clean
+		base();
+		return;
 	}
 }

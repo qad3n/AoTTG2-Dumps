@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.Unity.AndroidAudioInParameters
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/Unity/AndroidAudioInParameters.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Platforms/Unity/Android/UnityAndroidAudioInAEC.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -29,4 +29,17 @@ public struct AndroidAudioInParameters
 	[Token(Token = "0x40002A0")]
 	[FieldOffset(Offset = "0x0")]
 	public static AndroidAudioInParameters Default;
+
+	// Compiler-generated members the metadata stubs omit (static constructor, lambdas,
+	// iterator and async state machines), lifted from source/cpp/Photon/Voice/Unity/AndroidAudioInParameters.c.
+
+	// Photon.Voice.Unity.AndroidAudioInParameters$$.cctor: clean
+	static AndroidAudioInParameters()
+	{
+
+		(AndroidAudioInParameters.Default).EnableAEC = true;
+		(AndroidAudioInParameters.Default).EnableAGC = true;
+		(AndroidAudioInParameters.Default).EnableNS = true;
+		return;
+	}
 }

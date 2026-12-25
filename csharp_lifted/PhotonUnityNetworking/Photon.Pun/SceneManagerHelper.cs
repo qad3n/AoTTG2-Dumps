@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.SceneManagerHelper
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/SceneManagerHelper.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/PunClasses.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -19,7 +19,16 @@ public class SceneManagerHelper
 		[Address(RVA = "0x56F9110", Offset = "0x56F8110", VA = "0x56F9110")]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Pun/SceneManagerHelper.c (Photon.Pun.SceneManagerHelper$$get_ActiveSceneName): 3 lines keep C-only constructs
+			Scene UVar1;
+			ulong in_RAX;
+			String pSVar2;
+			uint uStack_4;
+
+			uStack_4 = (undefined4)((ulong)in_RAX >> 0x20);
+			UVar1 = SceneManager.GetActiveScene();
+			_local_8 = CONCAT44(uStack_4, UVar1.m_Handle.m_Value.m_Data);
+			return pSVar2;
 		}
 	}
 
@@ -30,7 +39,16 @@ public class SceneManagerHelper
 		[Address(RVA = "0x56F9160", Offset = "0x56F8160", VA = "0x56F9160")]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/Photon/Pun/SceneManagerHelper.c (Photon.Pun.SceneManagerHelper$$get_ActiveSceneBuildIndex): 3 lines keep C-only constructs
+			Scene UVar1;
+			int iVar2;
+			ulong in_RAX;
+			uint uStack_4;
+
+			uStack_4 = (undefined4)((ulong)in_RAX >> 0x20);
+			UVar1 = SceneManager.GetActiveScene();
+			_local_8 = CONCAT44(uStack_4, UVar1.m_Handle.m_Value.m_Data);
+			return iVar2;
 		}
 	}
 
@@ -38,5 +56,8 @@ public class SceneManagerHelper
 	[Address(RVA = "0x56F91B0", Offset = "0x56F81B0", VA = "0x56F91B0")]
 	public SceneManagerHelper()
 	{
+		// Lifted from source/cpp/Photon/Pun/SceneManagerHelper.c (Photon.Pun.SceneManagerHelper$$.ctor): clean
+		base();
+		return;
 	}
 }

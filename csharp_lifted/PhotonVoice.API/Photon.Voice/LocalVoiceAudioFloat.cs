@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.LocalVoiceAudioFloat
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/LocalVoiceAudioFloat.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/VoiceAudio.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -16,5 +16,24 @@ public class LocalVoiceAudioFloat : LocalVoiceAudio<float>
 	[Address(RVA = "0x5711500", Offset = "0x5710500", VA = "0x5711500")]
 	internal LocalVoiceAudioFloat(VoiceClient voiceClient, byte id, VoiceInfo voiceInfo, IAudioDesc audioSourceDesc, int channelId, VoiceCreateOptions opt)
 	{
+		// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioFloat.c (Photon.Voice.LocalVoiceAudioFloat$$.ctor): clean
+		int iVar1;
+		int iVar2;
+		AudioUtil.LevelMeterFloat __this_00;
+		AudioUtil.VoiceDetectorFloat __this_01;
+
+		base(voiceClient, id, voiceInfo, audioSourceDesc, channelId, opt);
+		iVar1 = this.info._SamplingRate_k__BackingField;
+		iVar2 = this.info._Channels_k__BackingField;
+		__this_00 = new AudioUtil.LevelMeterFloat(iVar1, iVar2);
+		__this_00.norm = 1.0;
+		this.levelMeter = (AudioUtil.LevelMeter<T>)__this_00;
+		iVar1 = this.info._SamplingRate_k__BackingField;
+		iVar2 = this.info._Channels_k__BackingField;
+		__this_01 = new AudioUtil.VoiceDetectorFloat(iVar1, iVar2);
+		__this_01.norm = 1.0;
+		this.voiceDetector = (AudioUtil.VoiceDetector<T>)__this_01;
+		this.initBuiltinProcessors();
+		return;
 	}
 }

@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.UtilityScripts.OnEscapeQuit
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/UtilityScripts/OnEscapeQuit.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/UtilityScripts/Prototyping/OnEscapeQuit.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Diagnostics;
 using Il2CppDummyDll;
@@ -20,11 +20,27 @@ public class OnEscapeQuit : MonoBehaviour
 	[Conditional("UNITY_IOS")]
 	public void Update()
 	{
+		// Lifted from source/cpp/Photon/Pun/UtilityScripts/OnEscapeQuit.c (Photon.Pun.UtilityScripts.OnEscapeQuit$$Update): clean
+		bool bVar1;
+
+		bVar1 = Input.GetKeyDown(0x1b);
+		if (bVar1) {
+			if ((typeof(Application)._2).cctor_finished_or_no_cctor == 0) {
+				Application.Quit();
+				return;
+			}
+			Application.Quit();
+			return;
+		}
+		return;
 	}
 
 	[Token(Token = "0x60000B0")]
 	[Address(RVA = "0x56F4E70", Offset = "0x56F3E70", VA = "0x56F4E70")]
 	public OnEscapeQuit()
 	{
+		// Lifted from source/cpp/Photon/Pun/UtilityScripts/OnEscapeQuit.c (Photon.Pun.UtilityScripts.OnEscapeQuit$$.ctor): clean
+		base();
+		return;
 	}
 }

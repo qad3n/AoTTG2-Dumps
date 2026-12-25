@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Chat.ChannelCreationOptions
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Chat/ChannelCreationOptions.c
 // Prior real C# source (older reference): Assets/Photon/PhotonChat/Code/ChannelCreationOptions.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
@@ -25,13 +25,17 @@ public class ChannelCreationOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c (Photon.Chat.ChannelCreationOptions$$get_PublishSubscribers): clean
+			return this._PublishSubscribers_k__BackingField;
 		}
 		[Token(Token = "0x6000002")]
 		[Address(RVA = "0x569E7C0", Offset = "0x569D7C0", VA = "0x569E7C0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c (Photon.Chat.ChannelCreationOptions$$set_PublishSubscribers): clean
+			this._PublishSubscribers_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -43,13 +47,17 @@ public class ChannelCreationOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c (Photon.Chat.ChannelCreationOptions$$get_MaxSubscribers): clean
+			return this._MaxSubscribers_k__BackingField;
 		}
 		[Token(Token = "0x6000004")]
 		[Address(RVA = "0x569E7E0", Offset = "0x569D7E0", VA = "0x569E7E0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c (Photon.Chat.ChannelCreationOptions$$set_MaxSubscribers): clean
+			this._MaxSubscribers_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -57,5 +65,21 @@ public class ChannelCreationOptions
 	[Address(RVA = "0x569E7F0", Offset = "0x569D7F0", VA = "0x569E7F0")]
 	public ChannelCreationOptions()
 	{
+		// Lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c (Photon.Chat.ChannelCreationOptions$$.ctor): clean
+		base();
+		return;
+	}
+
+	// Compiler-generated members the metadata stubs omit (static constructor, lambdas,
+	// iterator and async state machines), lifted from source/cpp/Photon/Chat/ChannelCreationOptions.c.
+
+	// Photon.Chat.ChannelCreationOptions$$.cctor: clean
+	static ChannelCreationOptions()
+	{
+		ChannelCreationOptions __this;
+
+		__this = new ChannelCreationOptions();
+		ChannelCreationOptions.Default = __this;
+		return;
 	}
 }

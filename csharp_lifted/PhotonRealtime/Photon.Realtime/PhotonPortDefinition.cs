@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.PhotonPortDefinition
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/PhotonPortDefinition.c
 // Prior real C# source (older reference): Assets/Photon/PhotonRealtime/Code/LoadBalancingClient.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -27,4 +27,17 @@ public struct PhotonPortDefinition
 	[Token(Token = "0x4000088")]
 	[FieldOffset(Offset = "0x4")]
 	public ushort GameServerPort;
+
+	// Compiler-generated members the metadata stubs omit (static constructor, lambdas,
+	// iterator and async state machines), lifted from source/cpp/Photon/Realtime/PhotonPortDefinition.c.
+
+	// Photon.Realtime.PhotonPortDefinition$$.cctor: clean
+	static PhotonPortDefinition()
+	{
+
+		(PhotonPortDefinition.AlternativeUdpPorts).NameServerPort = 27000;
+		(PhotonPortDefinition.AlternativeUdpPorts).MasterServerPort = 0x6979;
+		(PhotonPortDefinition.AlternativeUdpPorts).GameServerPort = 0x697a;
+		return;
+	}
 }

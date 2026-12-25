@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.EnterRoomParams
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/EnterRoomParams.c
 // Prior real C# source (older reference): Assets/Photon/PhotonRealtime/Code/LoadbalancingPeer.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using ExitGames.Client.Photon;
 using Il2CppDummyDll;
@@ -57,5 +57,9 @@ public class EnterRoomParams
 	[Address(RVA = "0x56AE520", Offset = "0x56AD520", VA = "0x56AE520")]
 	public EnterRoomParams()
 	{
+		// Lifted from source/cpp/Photon/Realtime/EnterRoomParams.c (Photon.Realtime.EnterRoomParams$$.ctor): clean
+		this.OnGameServer = true;
+		base();
+		return;
 	}
 }

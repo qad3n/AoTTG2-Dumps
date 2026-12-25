@@ -1,7 +1,7 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.PhotonTransportProtocol
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/PhotonTransportProtocol.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/PhotonTransport.cs
 // Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
 // ===============================================================

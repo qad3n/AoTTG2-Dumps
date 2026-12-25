@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.PhotonMessageInfo
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/PhotonMessageInfo.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/PunClasses.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -34,7 +34,8 @@ public struct PhotonMessageInfo
 		[Address(RVA = "0x56E6470", Offset = "0x56E5470", VA = "0x56E6470")]
 		get
 		{
-			return default(double);
+			// Lifted from source/cpp/Photon/Pun/PhotonMessageInfo.c (Photon.Pun.PhotonMessageInfo$$get_timestamp): clean
+			return (double)(uint)this.timeInt / 1000.0;
 		}
 	}
 
@@ -45,7 +46,8 @@ public struct PhotonMessageInfo
 		[Address(RVA = "0x56E6480", Offset = "0x56E5480", VA = "0x56E6480")]
 		get
 		{
-			return default(double);
+			// Lifted from source/cpp/Photon/Pun/PhotonMessageInfo.c (Photon.Pun.PhotonMessageInfo$$get_SentServerTime): clean
+			return (double)(uint)this.timeInt / 1000.0;
 		}
 	}
 
@@ -56,7 +58,8 @@ public struct PhotonMessageInfo
 		[Address(RVA = "0x56E6490", Offset = "0x56E5490", VA = "0x56E6490")]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/Photon/Pun/PhotonMessageInfo.c (Photon.Pun.PhotonMessageInfo$$get_SentServerTimestamp): clean
+			return this.timeInt;
 		}
 	}
 
@@ -64,12 +67,25 @@ public struct PhotonMessageInfo
 	[Address(RVA = "0x56D76B0", Offset = "0x56D66B0", VA = "0x56D76B0")]
 	public PhotonMessageInfo(Player player, int timestamp, PhotonView view)
 	{
+		// Lifted from source/cpp/Photon/Pun/PhotonMessageInfo.c (Photon.Pun.PhotonMessageInfo$$.ctor): clean
+		this.Sender = player;
+		this.timeInt = timestamp;
+		this.photonView = view;
+		return;
 	}
 
 	[Token(Token = "0x6000155")]
 	[Address(RVA = "0x56E64A0", Offset = "0x56E54A0", VA = "0x56E64A0", Slot = "3")]
 	public override string ToString()
 	{
-		return null;
+		// Lifted from source/cpp/Photon/Pun/PhotonMessageInfo.c (Photon.Pun.PhotonMessageInfo$$ToString): clean
+		object arg0;
+		String pSVar1;
+		double local_10;
+
+		local_10 = (double)(uint)this.timeInt / 1000.0;
+		arg0 = (object)local_10;
+		pSVar1 = String.Format("[PhotonMessageInfo: Sender='{1}' Senttime={0}]", arg0, (object)this.Sender);
+		return pSVar1;
 	}
 }

@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.ImageBufferInfo
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/ImageBufferInfo.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/VoiceCodec.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
@@ -39,12 +39,45 @@ public struct ImageBufferInfo
 			[Address(RVA = "0x5719CD0", Offset = "0x5718CD0", VA = "0x5719CD0")]
 			get
 			{
-				return default(int);
+				// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo.StrideSet$$get_Item): 1 lines keep C-only constructs
+				switch(key) {
+				case 0:
+					goto switchD_05819ce5_caseD_0;
+				case 1:
+					return this.stride1;
+				case 2:
+					return this.stride2;
+				case 3:
+					this = (ImageBufferInfo.StrideSet)&this.stride3;
+			switchD_05819ce5_caseD_0: ;
+					return *(int)this;
+				default: ;
+					return 0;
+				}
 			}
 			[Token(Token = "0x60002DE")]
 			[Address(RVA = "0x5719D00", Offset = "0x5718D00", VA = "0x5719D00")]
 			set
 			{
+				// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo.StrideSet$$set_Item): 3 lines keep C-only constructs
+				switch(key) {
+				case 0:
+					break;
+				case 1:
+					this = (ImageBufferInfo.StrideSet)&this.stride1;
+					break;
+				case 2:
+					this = (ImageBufferInfo.StrideSet)&this.stride2;
+					break;
+				case 3:
+					this = (ImageBufferInfo.StrideSet)&this.stride3;
+					break;
+				default: ;
+					goto switchD_05819d15_default;
+				}
+				*(int)this = value;
+			switchD_05819d15_default: ;
+				return;
 			}
 		}
 
@@ -56,13 +89,17 @@ public struct ImageBufferInfo
 			[CompilerGenerated]
 			readonly get
 			{
-				return default(int);
+				// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo.StrideSet$$get_Length): clean
+				return this._Length_k__BackingField;
 			}
 			[Token(Token = "0x60002E0")]
 			[Address(RVA = "0x5719D40", Offset = "0x5718D40", VA = "0x5719D40")]
 			[CompilerGenerated]
 			private set
 			{
+				// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo.StrideSet$$set_Length): clean
+				this._Length_k__BackingField = value;
+				return;
 			}
 		}
 
@@ -70,6 +107,13 @@ public struct ImageBufferInfo
 		[Address(RVA = "0x5719CB0", Offset = "0x5718CB0", VA = "0x5719CB0")]
 		public StrideSet(int length, int s0 = 0, int s1 = 0, int s2 = 0, int s3 = 0)
 		{
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo.StrideSet$$.ctor): clean
+			this._Length_k__BackingField = length;
+			this.stride0 = s0;
+			this.stride1 = s1;
+			this.stride2 = s2;
+			this.stride3 = s3;
+			return;
 		}
 	}
 
@@ -81,7 +125,8 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Width): clean
+			return this._Width_k__BackingField;
 		}
 	}
 
@@ -93,7 +138,8 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Height): clean
+			return this._Height_k__BackingField;
 		}
 	}
 
@@ -105,7 +151,20 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		get
 		{
-			return default(StrideSet);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Stride): clean
+			int iVar1;
+			int iVar2;
+			int iVar3;
+
+			__return_storage_ptr__._Length_k__BackingField =this._Stride_k__BackingField._Length_k__BackingField;
+			iVar1 = this._Stride_k__BackingField.stride1;
+			iVar2 = this._Stride_k__BackingField.stride2;
+			iVar3 = this._Stride_k__BackingField.stride3;
+			__return_storage_ptr__.stride0 = this._Stride_k__BackingField.stride0;
+			__return_storage_ptr__.stride1 = iVar1;
+			__return_storage_ptr__.stride2 = iVar2;
+			__return_storage_ptr__.stride3 = iVar3;
+			return __return_storage_ptr__;
 		}
 	}
 
@@ -117,7 +176,8 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		get
 		{
-			return default(ImageFormat);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Format): clean
+			return this._Format_k__BackingField;
 		}
 	}
 
@@ -129,13 +189,17 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		readonly get
 		{
-			return default(Rotation);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Rotation): clean
+			return this._Rotation_k__BackingField;
 		}
 		[Token(Token = "0x60002D8")]
 		[Address(RVA = "0x5719BF0", Offset = "0x5718BF0", VA = "0x5719BF0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$set_Rotation): clean
+			this._Rotation_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -147,13 +211,17 @@ public struct ImageBufferInfo
 		[CompilerGenerated]
 		readonly get
 		{
-			return default(Flip);
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$get_Flip): clean
+			return (Flip)this._Flip_k__BackingField;
 		}
 		[Token(Token = "0x60002DA")]
 		[Address(RVA = "0x5719C10", Offset = "0x5718C10", VA = "0x5719C10")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$set_Flip): clean
+			this._Flip_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -161,5 +229,17 @@ public struct ImageBufferInfo
 	[Address(RVA = "0x5719C20", Offset = "0x5718C20", VA = "0x5719C20")]
 	public ImageBufferInfo(int width, int height, StrideSet stride, ImageFormat format)
 	{
+		// Lifted from source/cpp/Photon/Voice/ImageBufferInfo.c (Photon.Voice.ImageBufferInfo$$.ctor): clean
+		this._Width_k__BackingField = width;
+		this._Height_k__BackingField = height;
+		this._Stride_k__BackingField.stride0 = stride.stride0;
+		this._Stride_k__BackingField.stride1 = stride.stride1;
+		this._Stride_k__BackingField.stride2 = stride.stride2;
+		this._Stride_k__BackingField.stride3 = stride.stride3;
+		this._Stride_k__BackingField._Length_k__BackingField = stride._Length_k__BackingField;
+		this._Format_k__BackingField = format;
+		this._Rotation_k__BackingField = 0;
+		this._Flip_k__BackingField = (Flip.None);
+		return;
 	}
 }

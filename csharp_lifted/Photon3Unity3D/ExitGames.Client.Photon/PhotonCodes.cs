@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.PhotonCodes
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/PhotonCodes.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -34,4 +34,19 @@ internal static class PhotonCodes
 
 	[Token(Token = "0x40000D2")]
 	public const byte Ok = 0;
+
+	// Compiler-generated members the metadata stubs omit (static constructor, lambdas,
+	// iterator and async state machines), lifted from source/cpp/ExitGames/Client/Photon/PhotonCodes.c.
+
+	// ExitGames.Client.Photon.PhotonCodes$$.cctor: clean
+	static PhotonCodes()
+	{
+
+		PhotonCodes.ClientKey = 1;
+		PhotonCodes.ModeKey = 2;
+		PhotonCodes.ServerKey = 1;
+		PhotonCodes.InitEncryption = 0;
+		PhotonCodes.Ping = 1;
+		return;
+	}
 }

@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.UnsupportedCodecException
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/UnsupportedCodecException.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/VoiceCodec.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -17,5 +17,15 @@ internal class UnsupportedCodecException : Exception
 	[Address(RVA = "0x5719600", Offset = "0x5718600", VA = "0x5719600")]
 	public UnsupportedCodecException(string info, Codec codec)
 	{
+		// Lifted from source/cpp/Photon/Voice/UnsupportedCodecException.c (Photon.Voice.UnsupportedCodecException$$.ctor): 1 lines keep C-only constructs
+		String pSVar1;
+		Enum local_30;
+
+		local_30.klass = (Enum)typeof(Codec);
+		local_30.monitor = (IntPtr)0xffffffffffffffff;
+		pSVar1 = local_30.ToString();
+		pSVar1 = String.Concat("[PV] ", info, ": unsupported codec: ", pSVar1);
+		base(pSVar1);
+		return;
 	}
 }

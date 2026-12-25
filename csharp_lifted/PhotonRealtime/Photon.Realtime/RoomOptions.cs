@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.RoomOptions
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/RoomOptions.c
 // Prior real C# source (older reference): Assets/Photon/PhotonRealtime/Code/LoadbalancingPeer.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Runtime.CompilerServices;
 using ExitGames.Client.Photon;
@@ -61,12 +61,16 @@ public class RoomOptions
 		[Address(RVA = "0x56BB540", Offset = "0x56BA540", VA = "0x56BB540")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_IsVisible): clean
+			return this.isVisible;
 		}
 		[Token(Token = "0x6000124")]
 		[Address(RVA = "0x56BB550", Offset = "0x56BA550", VA = "0x56BB550")]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_IsVisible): clean
+			this.isVisible = value;
+			return;
 		}
 	}
 
@@ -77,12 +81,16 @@ public class RoomOptions
 		[Address(RVA = "0x56BB560", Offset = "0x56BA560", VA = "0x56BB560")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_IsOpen): clean
+			return this.isOpen;
 		}
 		[Token(Token = "0x6000126")]
 		[Address(RVA = "0x56BB570", Offset = "0x56BA570", VA = "0x56BB570")]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_IsOpen): clean
+			this.isOpen = value;
+			return;
 		}
 	}
 
@@ -93,12 +101,16 @@ public class RoomOptions
 		[Address(RVA = "0x56BB580", Offset = "0x56BA580", VA = "0x56BB580")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_CleanupCacheOnLeave): clean
+			return this.cleanupCacheOnLeave;
 		}
 		[Token(Token = "0x6000128")]
 		[Address(RVA = "0x56BB590", Offset = "0x56BA590", VA = "0x56BB590")]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_CleanupCacheOnLeave): clean
+			this.cleanupCacheOnLeave = value;
+			return;
 		}
 	}
 
@@ -110,13 +122,17 @@ public class RoomOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_SuppressRoomEvents): clean
+			return this._SuppressRoomEvents_k__BackingField;
 		}
 		[Token(Token = "0x600012A")]
 		[Address(RVA = "0x56BB5B0", Offset = "0x56BA5B0", VA = "0x56BB5B0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_SuppressRoomEvents): clean
+			this._SuppressRoomEvents_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -128,13 +144,17 @@ public class RoomOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_SuppressPlayerInfo): clean
+			return this._SuppressPlayerInfo_k__BackingField;
 		}
 		[Token(Token = "0x600012C")]
 		[Address(RVA = "0x56BB5D0", Offset = "0x56BA5D0", VA = "0x56BB5D0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_SuppressPlayerInfo): clean
+			this._SuppressPlayerInfo_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -146,13 +166,17 @@ public class RoomOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_PublishUserId): clean
+			return this._PublishUserId_k__BackingField;
 		}
 		[Token(Token = "0x600012E")]
 		[Address(RVA = "0x56BB5F0", Offset = "0x56BA5F0", VA = "0x56BB5F0")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_PublishUserId): clean
+			this._PublishUserId_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -164,13 +188,17 @@ public class RoomOptions
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_DeleteNullProperties): clean
+			return this._DeleteNullProperties_k__BackingField;
 		}
 		[Token(Token = "0x6000130")]
 		[Address(RVA = "0x56BB610", Offset = "0x56BA610", VA = "0x56BB610")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_DeleteNullProperties): clean
+			this._DeleteNullProperties_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -181,12 +209,16 @@ public class RoomOptions
 		[Address(RVA = "0x56BB620", Offset = "0x56BA620", VA = "0x56BB620")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$get_BroadcastPropsChangeToAll): clean
+			return this.broadcastPropsChangeToAll;
 		}
 		[Token(Token = "0x6000132")]
 		[Address(RVA = "0x56BB630", Offset = "0x56BA630", VA = "0x56BB630")]
 		set
 		{
+			// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$set_BroadcastPropsChangeToAll): clean
+			this.broadcastPropsChangeToAll = value;
+			return;
 		}
 	}
 
@@ -194,5 +226,16 @@ public class RoomOptions
 	[Address(RVA = "0x56B8C70", Offset = "0x56B7C70", VA = "0x56B8C70")]
 	public RoomOptions()
 	{
+		// Lifted from source/cpp/Photon/Realtime/RoomOptions.c (Photon.Realtime.RoomOptions$$.ctor): clean
+		String[] pSVar1;
+
+		this.isVisible = true;
+		this.isOpen = true;
+		this.cleanupCacheOnLeave = true;
+		pSVar1 = (String[])new string[0];
+		this.CustomRoomPropertiesForLobby = pSVar1;
+		this.broadcastPropsChangeToAll = true;
+		base();
+		return;
 	}
 }

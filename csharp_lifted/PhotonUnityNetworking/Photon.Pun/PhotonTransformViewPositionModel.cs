@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.PhotonTransformViewPositionModel
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/PhotonTransformViewPositionModel.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/Views/PhotonTransformViewClassic.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -86,5 +86,16 @@ public class PhotonTransformViewPositionModel
 	[Address(RVA = "0x56FF680", Offset = "0x56FE680", VA = "0x56FF680")]
 	public PhotonTransformViewPositionModel()
 	{
+		// Lifted from source/cpp/Photon/Pun/PhotonTransformViewPositionModel.c (Photon.Pun.PhotonTransformViewPositionModel$$.ctor): clean
+		this.TeleportEnabled = true;
+		this.TeleportIfDistanceGreaterThan = 3.0;
+		this.InterpolateOption = 2;
+		this.InterpolateMoveTowardsSpeed = 1.0;
+		this.InterpolateLerpSpeed = 1.0;
+		this.ExtrapolateSpeed = 1.0;
+		this.ExtrapolateIncludingRoundTripTime = true;
+		this.ExtrapolateNumberOfStoredPositions = 1;
+		base();
+		return;
 	}
 }

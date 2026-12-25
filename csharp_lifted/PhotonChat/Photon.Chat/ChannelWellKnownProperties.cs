@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Chat.ChannelWellKnownProperties
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Chat/ChannelWellKnownProperties.c
 // Prior real C# source (older reference): Assets/Photon/PhotonChat/Code/ChannelWellKnownProperties.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -22,5 +22,8 @@ public class ChannelWellKnownProperties
 	[Address(RVA = "0x569E870", Offset = "0x569D870", VA = "0x569E870")]
 	public ChannelWellKnownProperties()
 	{
+		// Lifted from source/cpp/Photon/Chat/ChannelWellKnownProperties.c (Photon.Chat.ChannelWellKnownProperties$$.ctor): clean
+		base();
+		return;
 	}
 }

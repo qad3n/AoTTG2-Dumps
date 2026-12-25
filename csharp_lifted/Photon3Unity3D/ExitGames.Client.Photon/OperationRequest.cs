@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.OperationRequest
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/OperationRequest.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -24,5 +24,8 @@ public class OperationRequest
 	[Address(RVA = "0x5668570", Offset = "0x5667570", VA = "0x5668570")]
 	public OperationRequest()
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/OperationRequest.c (ExitGames.Client.Photon.OperationRequest$$.ctor): clean
+		base();
+		return;
 	}
 }

@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.SimulationItem
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/SimulationItem.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Diagnostics;
 using System.Runtime.CompilerServices;
@@ -34,13 +34,17 @@ internal class SimulationItem
 		[CompilerGenerated]
 		get
 		{
-			return default(int);
+			// Lifted from source/cpp/ExitGames/Client/Photon/SimulationItem.c (ExitGames.Client.Photon.SimulationItem$$get_Delay): clean
+			return this._Delay_k__BackingField;
 		}
 		[Token(Token = "0x60000E3")]
 		[Address(RVA = "0x565D5A0", Offset = "0x565C5A0", VA = "0x565D5A0")]
 		[CompilerGenerated]
 		internal set
 		{
+			// Lifted from source/cpp/ExitGames/Client/Photon/SimulationItem.c (ExitGames.Client.Photon.SimulationItem$$set_Delay): clean
+			this._Delay_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -48,5 +52,17 @@ internal class SimulationItem
 	[Address(RVA = "0x565D510", Offset = "0x565C510", VA = "0x565D510")]
 	public SimulationItem()
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/SimulationItem.c (ExitGames.Client.Photon.SimulationItem$$.ctor): clean
+		Stopwatch pSVar1;
+
+		base();
+		pSVar1 = new Stopwatch();
+		this.stopw = pSVar1;
+		pSVar1 = this.stopw;
+		if (pSVar1 == null) {
+			throw new NullReferenceException();
+		}
+		pSVar1.Start();
+		return;
 	}
 }

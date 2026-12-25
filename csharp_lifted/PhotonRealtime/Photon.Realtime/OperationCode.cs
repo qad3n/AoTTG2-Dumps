@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.OperationCode
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/OperationCode.c
 // Prior real C# source (older reference): Assets/Photon/PhotonRealtime/Code/LoadbalancingPeer.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -79,5 +79,8 @@ public class OperationCode
 	[Address(RVA = "0x56BB530", Offset = "0x56BA530", VA = "0x56BB530")]
 	public OperationCode()
 	{
+		// Lifted from source/cpp/Photon/Realtime/OperationCode.c (Photon.Realtime.OperationCode$$.ctor): clean
+		base();
+		return;
 	}
 }

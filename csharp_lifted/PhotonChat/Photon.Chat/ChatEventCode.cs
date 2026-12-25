@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Chat.ChatEventCode
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Chat/ChatEventCode.c
 // Prior real C# source (older reference): Assets/Photon/PhotonChat/Code/ChatEventCode.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -49,5 +49,8 @@ public class ChatEventCode
 	[Address(RVA = "0x56A56F0", Offset = "0x56A46F0", VA = "0x56A56F0")]
 	public ChatEventCode()
 	{
+		// Lifted from source/cpp/Photon/Chat/ChatEventCode.c (Photon.Chat.ChatEventCode$$.ctor): clean
+		base();
+		return;
 	}
 }

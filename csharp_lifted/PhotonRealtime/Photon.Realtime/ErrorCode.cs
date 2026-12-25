@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.ErrorCode
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/ErrorCode.c
 // Prior real C# source (older reference): Assets/Photon/PhotonChat/Code/ChatPeer.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -109,5 +109,8 @@ public class ErrorCode
 	[Address(RVA = "0x56BB4E0", Offset = "0x56BA4E0", VA = "0x56BB4E0")]
 	public ErrorCode()
 	{
+		// Lifted from source/cpp/Photon/Realtime/ErrorCode.c (Photon.Realtime.ErrorCode$$.ctor): clean
+		base();
+		return;
 	}
 }

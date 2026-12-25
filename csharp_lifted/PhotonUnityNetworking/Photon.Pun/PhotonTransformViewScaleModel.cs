@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.PhotonTransformViewScaleModel
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/PhotonTransformViewScaleModel.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/Views/PhotonTransformViewClassic.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -45,5 +45,9 @@ public class PhotonTransformViewScaleModel
 	[Address(RVA = "0x56FF6E0", Offset = "0x56FE6E0", VA = "0x56FF6E0")]
 	public PhotonTransformViewScaleModel()
 	{
+		// Lifted from source/cpp/Photon/Pun/PhotonTransformViewScaleModel.c (Photon.Pun.PhotonTransformViewScaleModel$$.ctor): clean
+		this.InterpolateMoveTowardsSpeed = 1.0;
+		base();
+		return;
 	}
 }

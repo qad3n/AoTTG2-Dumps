@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.UtilityScripts.PunPlayerScores
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/UtilityScripts/PunPlayerScores.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/UtilityScripts/PhotonPlayer/PunPlayerScores.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 using UnityEngine;
@@ -20,5 +20,8 @@ public class PunPlayerScores : MonoBehaviour
 	[Address(RVA = "0x56F2420", Offset = "0x56F1420", VA = "0x56F2420")]
 	public PunPlayerScores()
 	{
+		// Lifted from source/cpp/Photon/Pun/UtilityScripts/PunPlayerScores.c (Photon.Pun.UtilityScripts.PunPlayerScores$$.ctor): clean
+		base();
+		return;
 	}
 }

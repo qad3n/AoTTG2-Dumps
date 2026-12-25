@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.DisconnectMessage
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/DisconnectMessage.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Collections.Generic;
 using Il2CppDummyDll;
@@ -29,5 +29,8 @@ public class DisconnectMessage
 	[Address(RVA = "0x5668860", Offset = "0x5667860", VA = "0x5668860")]
 	public DisconnectMessage()
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/DisconnectMessage.c (ExitGames.Client.Photon.DisconnectMessage$$.ctor): clean
+		base();
+		return;
 	}
 }

@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.CustomType
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/CustomType.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -41,11 +41,25 @@ internal class CustomType
 	[Address(RVA = "0x56690D0", Offset = "0x56680D0", VA = "0x56690D0")]
 	public CustomType(Type type, byte code, SerializeMethod serializeFunction, DeserializeMethod deserializeFunction)
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/CustomType.c (ExitGames.Client.Photon.CustomType$$.ctor): clean
+		base();
+		this.Type = type;
+		this.Code = code;
+		this.SerializeFunction = serializeFunction;
+		this.DeserializeFunction = deserializeFunction;
+		return;
 	}
 
 	[Token(Token = "0x60001EF")]
 	[Address(RVA = "0x5669130", Offset = "0x5668130", VA = "0x5669130")]
 	public CustomType(Type type, byte code, SerializeStreamMethod serializeFunction, DeserializeStreamMethod deserializeFunction)
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/CustomType.c (ExitGames.Client.Photon.CustomType$$.ctor): clean
+		base();
+		this.Type = type;
+		this.Code = code;
+		this.SerializeStreamFunction = serializeFunction;
+		this.DeserializeStreamFunction = deserializeFunction;
+		return;
 	}
 }

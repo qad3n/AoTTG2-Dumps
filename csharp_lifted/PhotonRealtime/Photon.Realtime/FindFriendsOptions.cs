@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Realtime.FindFriendsOptions
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Realtime/FindFriendsOptions.c
 // Prior real C# source (older reference): Assets/Photon/PhotonRealtime/Code/LoadbalancingPeer.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 
@@ -28,12 +28,28 @@ public class FindFriendsOptions
 	[Address(RVA = "0x56BA2C0", Offset = "0x56B92C0", VA = "0x56BA2C0")]
 	internal int ToIntFlags()
 	{
-		return default(int);
+		// Lifted from source/cpp/Photon/Realtime/FindFriendsOptions.c (Photon.Realtime.FindFriendsOptions$$ToIntFlags): clean
+		uint uVar1;
+		uint uVar2;
+
+		uVar1 = (uint)this.CreatedOnGs;
+		uVar2 = uVar1 | 2;
+		if (this.Visible == false) {
+			uVar2 = uVar1;
+		}
+		uVar1 = uVar2 | 4;
+		if (this.Open == false) {
+			uVar1 = uVar2;
+		}
+		return uVar1;
 	}
 
 	[Token(Token = "0x600011A")]
 	[Address(RVA = "0x56BB4D0", Offset = "0x56BA4D0", VA = "0x56BB4D0")]
 	public FindFriendsOptions()
 	{
+		// Lifted from source/cpp/Photon/Realtime/FindFriendsOptions.c (Photon.Realtime.FindFriendsOptions$$.ctor): clean
+		base();
+		return;
 	}
 }

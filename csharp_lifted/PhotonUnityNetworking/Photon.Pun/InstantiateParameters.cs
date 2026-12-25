@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.InstantiateParameters
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/InstantiateParameters.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/PhotonNetwork.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using Il2CppDummyDll;
 using Photon.Realtime;
@@ -54,5 +54,26 @@ public struct InstantiateParameters
 	[Address(RVA = "0x56CAB60", Offset = "0x56C9B60", VA = "0x56CAB60")]
 	public InstantiateParameters(string prefabName, Vector3 position, Quaternion rotation, byte group, object[] data, byte objLevelPrefix, int[] viewIDs, Player creator, int timestamp)
 	{
+		// Lifted from source/cpp/Photon/Pun/InstantiateParameters.c (Photon.Pun.InstantiateParameters$$.ctor): clean
+		float fStack_58;
+		float fStack_54;
+
+		this.prefabName = prefabName;
+		this.position.x = position.x;
+		this.position.y = position.y;
+		this.position.z = position.z;
+		fStack_58 = rotation.x;
+		fStack_54 = rotation.y;
+		this.rotation.x = fStack_58;
+		this.rotation.y = fStack_54;
+		this.rotation.z = rotation.z;
+		this.rotation.w = rotation.w;
+		this.group = group;
+		this.data = data;
+		this.objLevelPrefix = objLevelPrefix;
+		this.viewIDs = viewIDs;
+		this.creator = creator;
+		this.timestamp = timestamp;
+		return;
 	}
 }

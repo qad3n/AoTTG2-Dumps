@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.Unity.PhotonVoiceCreatedParams
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Platforms/Unity/Common.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
@@ -21,13 +21,17 @@ public class PhotonVoiceCreatedParams
 		[CompilerGenerated]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c (Photon.Voice.Unity.PhotonVoiceCreatedParams$$get_Voice): clean
+			return this._Voice_k__BackingField;
 		}
 		[Token(Token = "0x6000388")]
 		[Address(RVA = "0x5722240", Offset = "0x5721240", VA = "0x5722240")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c (Photon.Voice.Unity.PhotonVoiceCreatedParams$$set_Voice): clean
+			this._Voice_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -39,13 +43,17 @@ public class PhotonVoiceCreatedParams
 		[CompilerGenerated]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c (Photon.Voice.Unity.PhotonVoiceCreatedParams$$get_AudioDesc): clean
+			return this._AudioDesc_k__BackingField;
 		}
 		[Token(Token = "0x600038A")]
 		[Address(RVA = "0x5722260", Offset = "0x5721260", VA = "0x5722260")]
 		[CompilerGenerated]
 		set
 		{
+			// Lifted from source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c (Photon.Voice.Unity.PhotonVoiceCreatedParams$$set_AudioDesc): clean
+			this._AudioDesc_k__BackingField = value;
+			return;
 		}
 	}
 
@@ -53,5 +61,8 @@ public class PhotonVoiceCreatedParams
 	[Address(RVA = "0x5722270", Offset = "0x5721270", VA = "0x5722270")]
 	public PhotonVoiceCreatedParams()
 	{
+		// Lifted from source/cpp/Photon/Voice/Unity/PhotonVoiceCreatedParams.c (Photon.Voice.Unity.PhotonVoiceCreatedParams$$.ctor): clean
+		base();
+		return;
 	}
 }

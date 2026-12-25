@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.LocalVoiceAudioDummy
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/LocalVoiceAudioDummy.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/VoiceAudio.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using System.Runtime.InteropServices;
@@ -33,7 +33,8 @@ public class LocalVoiceAudioDummy : LocalVoice, ILocalVoiceAudio
 		[Address(RVA = "0x57113B0", Offset = "0x57103B0", VA = "0x57113B0", Slot = "7")]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c (Photon.Voice.LocalVoiceAudioDummy$$get_VoiceDetector): clean
+			return (AudioUtil.IVoiceDetector)this.voiceDetector;
 		}
 	}
 
@@ -44,7 +45,8 @@ public class LocalVoiceAudioDummy : LocalVoice, ILocalVoiceAudio
 		[Address(RVA = "0x57113C0", Offset = "0x57103C0", VA = "0x57113C0", Slot = "8")]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c (Photon.Voice.LocalVoiceAudioDummy$$get_LevelMeter): clean
+			return (AudioUtil.ILevelMeter)this.levelMeter;
 		}
 	}
 
@@ -55,7 +57,8 @@ public class LocalVoiceAudioDummy : LocalVoice, ILocalVoiceAudio
 		[Address(RVA = "0x57113D0", Offset = "0x57103D0", VA = "0x57113D0", Slot = "9")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c (Photon.Voice.LocalVoiceAudioDummy$$get_VoiceDetectorCalibrating): clean
+			return false;
 		}
 	}
 
@@ -63,11 +66,36 @@ public class LocalVoiceAudioDummy : LocalVoice, ILocalVoiceAudio
 	[Address(RVA = "0x57113E0", Offset = "0x57103E0", VA = "0x57113E0", Slot = "10")]
 	public void VoiceDetectorCalibrate(int durationMs, [Optional] Action<float> onCalibrated)
 	{
+		// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c (Photon.Voice.LocalVoiceAudioDummy$$VoiceDetectorCalibrate): clean
+		return;
 	}
 
 	[Token(Token = "0x6000244")]
 	[Address(RVA = "0x57113F0", Offset = "0x57103F0", VA = "0x57113F0")]
 	public LocalVoiceAudioDummy()
 	{
+		// Lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c (Photon.Voice.LocalVoiceAudioDummy$$.ctor): clean
+		AudioUtil.VoiceDetectorDummy __this_00;
+		object __this_01;
+
+		base();
+		__this_00 = new AudioUtil.VoiceDetectorDummy();
+		this.voiceDetector = __this_00;
+		__this_01 = new AudioUtil.LevelMeterDummy();
+		this.levelMeter = (AudioUtil.LevelMeterDummy)__this_01;
+		return;
+	}
+
+	// Compiler-generated members the metadata stubs omit (static constructor, lambdas,
+	// iterator and async state machines), lifted from source/cpp/Photon/Voice/LocalVoiceAudioDummy.c.
+
+	// Photon.Voice.LocalVoiceAudioDummy$$.cctor: clean
+	static LocalVoiceAudioDummy()
+	{
+		LocalVoiceAudioDummy __this;
+
+		__this = new LocalVoiceAudioDummy();
+		LocalVoiceAudioDummy.Dummy = __this;
+		return;
 	}
 }

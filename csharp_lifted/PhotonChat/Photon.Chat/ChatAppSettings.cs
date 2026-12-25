@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Chat.ChatAppSettings
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Chat/ChatAppSettings.c
 // Prior real C# source (older reference): Assets/Photon/PhotonChat/Code/ChatAppSettings.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using ExitGames.Client.Photon;
@@ -58,7 +58,10 @@ public class ChatAppSettings
 		[Address(RVA = "0x569E880", Offset = "0x569D880", VA = "0x569E880")]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Chat/ChatAppSettings.c (Photon.Chat.ChatAppSettings$$get_IsDefaultNameServer): clean
+			bool bVar1;
+
+			return bVar1;
 		}
 	}
 
@@ -66,5 +69,10 @@ public class ChatAppSettings
 	[Address(RVA = "0x569E890", Offset = "0x569D890", VA = "0x569E890")]
 	public ChatAppSettings()
 	{
+		// Lifted from source/cpp/Photon/Chat/ChatAppSettings.c (Photon.Chat.ChatAppSettings$$.ctor): clean
+		this.EnableProtocolFallback = true;
+		this.NetworkLogging = 1;
+		base();
+		return;
 	}
 }

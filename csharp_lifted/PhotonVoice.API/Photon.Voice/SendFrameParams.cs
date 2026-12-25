@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Voice.SendFrameParams
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Voice/SendFrameParams.c
 // Prior real C# source (older reference): Assets/Photon/PhotonVoice/PhotonVoiceApi/Core/VoiceClient.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
@@ -21,7 +21,8 @@ public readonly struct SendFrameParams
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$get_TargetMe): clean
+			return this._TargetMe_k__BackingField;
 		}
 	}
 
@@ -33,7 +34,8 @@ public readonly struct SendFrameParams
 		[CompilerGenerated]
 		get
 		{
-			return null;
+			// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$get_TargetPlayers): clean
+			return this._TargetPlayers_k__BackingField;
 		}
 	}
 
@@ -45,7 +47,8 @@ public readonly struct SendFrameParams
 		[CompilerGenerated]
 		get
 		{
-			return default(byte);
+			// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$get_InterestGroup): clean
+			return this._InterestGroup_k__BackingField;
 		}
 	}
 
@@ -57,7 +60,8 @@ public readonly struct SendFrameParams
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$get_Reliable): clean
+			return this._Reliable_k__BackingField;
 		}
 	}
 
@@ -69,7 +73,8 @@ public readonly struct SendFrameParams
 		[CompilerGenerated]
 		get
 		{
-			return default(bool);
+			// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$get_Encrypt): clean
+			return this._Encrypt_k__BackingField;
 		}
 	}
 
@@ -77,5 +82,12 @@ public readonly struct SendFrameParams
 	[Address(RVA = "0x5709E80", Offset = "0x5708E80", VA = "0x5709E80")]
 	public SendFrameParams(bool targetMe, int[] targetPlayers, byte interestGroup, bool reliable, bool encrypt)
 	{
+		// Lifted from source/cpp/Photon/Voice/SendFrameParams.c (Photon.Voice.SendFrameParams$$.ctor): clean
+		this._TargetMe_k__BackingField = targetMe;
+		this._TargetPlayers_k__BackingField = targetPlayers;
+		this._InterestGroup_k__BackingField = interestGroup;
+		this._Reliable_k__BackingField = reliable;
+		this._Encrypt_k__BackingField = encrypt;
+		return;
 	}
 }

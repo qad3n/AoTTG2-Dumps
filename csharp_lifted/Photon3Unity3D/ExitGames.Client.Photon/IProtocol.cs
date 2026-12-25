@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: ExitGames.Client.Photon.IProtocol
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/ExitGames/Client/Photon/IProtocol.c
 // Prior real C# source: none (type is newer than the last public source snapshot)
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using System.Collections.Generic;
@@ -91,39 +91,87 @@ public abstract class IProtocol
 	[Address(RVA = "0x565C650", Offset = "0x565B650", VA = "0x565C650")]
 	public byte[] Serialize(object obj)
 	{
-		return null;
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$Serialize): clean
+		StreamBuffer __this_00;
+		Byte[] pSVar1;
+
+		__this_00 = new StreamBuffer(0x40);
+		this.Serialize(__this_00, obj, true);
+		if (__this_00 == null) {
+			throw new NullReferenceException();
+		}
+		return pSVar1;
 	}
 
 	[Token(Token = "0x60000C6")]
 	[Address(RVA = "0x565C6D0", Offset = "0x565B6D0", VA = "0x565C6D0")]
 	public object Deserialize(StreamBuffer stream)
 	{
-		return null;
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$Deserialize): clean
+		object pIVar1;
+		byte uVar2;
+
+		if (stream == null) {
+			throw new NullReferenceException();
+		}
+		uVar2 = stream.ReadByte();
+		pIVar1 = this.Deserialize(stream, uVar2, 0);
+		return pIVar1;
 	}
 
 	[Token(Token = "0x60000C7")]
 	[Address(RVA = "0x565C720", Offset = "0x565B720", VA = "0x565C720")]
 	public object Deserialize(byte[] serializedData)
 	{
-		return null;
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$Deserialize): clean
+		byte uVar1;
+		StreamBuffer __this_00;
+		object pIVar2;
+
+		__this_00 = new StreamBuffer(serializedData);
+		if (__this_00 == null) {
+			throw new NullReferenceException();
+		}
+		uVar1 = __this_00.ReadByte();
+		pIVar2 = this.Deserialize(__this_00, uVar1, 0);
+		return pIVar2;
 	}
 
 	[Token(Token = "0x60000C8")]
 	[Address(RVA = "0x565C7A0", Offset = "0x565B7A0", VA = "0x565C7A0")]
 	public object DeserializeMessage(StreamBuffer stream)
 	{
-		return null;
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$DeserializeMessage): clean
+		object pIVar1;
+		byte uVar2;
+
+		if (stream == null) {
+			throw new NullReferenceException();
+		}
+		uVar2 = stream.ReadByte();
+		pIVar1 = this.Deserialize(stream, uVar2, 0);
+		return pIVar1;
 	}
 
 	[Token(Token = "0x60000C9")]
 	[Address(RVA = "0x565C7F0", Offset = "0x565B7F0", VA = "0x565C7F0")]
 	internal void SerializeMessage(StreamBuffer ms, object msg)
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$SerializeMessage): clean
+		this.Serialize(ms, msg, true);
+		return;
 	}
 
 	[Token(Token = "0x60000CA")]
 	[Address(RVA = "0x565C810", Offset = "0x565B810", VA = "0x565C810")]
 	protected IProtocol()
 	{
+		// Lifted from source/cpp/ExitGames/Client/Photon/IProtocol.c (ExitGames.Client.Photon.IProtocol$$.ctor): clean
+		ByteArraySlicePool __this_00;
+
+		__this_00 = new ByteArraySlicePool();
+		this.ByteArraySlicePool = __this_00;
+		base();
+		return;
 	}
 }

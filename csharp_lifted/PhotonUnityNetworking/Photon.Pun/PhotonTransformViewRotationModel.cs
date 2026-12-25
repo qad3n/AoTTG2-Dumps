@@ -1,9 +1,9 @@
 // ==================== AoTTG2 cross-reference ====================
 // Type: Photon.Pun.PhotonTransformViewRotationModel
 // Update status: unchanged since the previous dump
-// No native C: this type has no methods, or its assembly is out of native scope.
+// Real method bodies (native C decompile): source/cpp/Photon/Pun/PhotonTransformViewRotationModel.c
 // Prior real C# source (older reference): Assets/Photon/PhotonUnityNetworking/Code/Views/PhotonTransformViewClassic.cs
-// Bodies below are empty IL2CPP metadata stubs; the logic lives in the native C.
+// Bodies below are the native C lifted into C# syntax by tools/pipeline/lift_csharp.py.
 // ===============================================================
 using System;
 using Il2CppDummyDll;
@@ -45,5 +45,11 @@ public class PhotonTransformViewRotationModel
 	[Address(RVA = "0x56FF6C0", Offset = "0x56FE6C0", VA = "0x56FF6C0")]
 	public PhotonTransformViewRotationModel()
 	{
+		// Lifted from source/cpp/Photon/Pun/PhotonTransformViewRotationModel.c (Photon.Pun.PhotonTransformViewRotationModel$$.ctor): clean
+		this.InterpolateOption = 1;
+		this.InterpolateRotateTowardsSpeed = 180.0;
+		this.InterpolateLerpSpeed = 5.0;
+		base();
+		return;
 	}
 }
